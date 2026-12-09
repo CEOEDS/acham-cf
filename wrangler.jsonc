@@ -4,6 +4,6 @@
   "compatibility_date": "2025-01-01",
   "keep_vars": true,
   "d1_databases": [
-    { "binding": "DB", "database_name": "acham-db", "database_id": "PASTE_DATABASE_ID_HERE" }
+    { "binding": "DB", "database_name": "acham-db", "database_id": "72e32725-4090-4f70-88f1-d77d2e772914" }
   ]
 }
